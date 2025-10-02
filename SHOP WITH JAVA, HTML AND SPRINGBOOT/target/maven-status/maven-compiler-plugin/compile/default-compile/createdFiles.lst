@@ -1,0 +1,8 @@
+com\shop\tienda\model\Cliente.class
+com\shop\tienda\model\Categoria.class
+com\shop\tienda\repository\ClienteRepository.class
+com\shop\tienda\model\Producto.class
+com\shop\tienda\model\Factura.class
+com\shop\tienda\model\Pedido.class
+com\shop\tienda\controller\ClienteController.class
+com\shop\tienda\ShopApplication.class

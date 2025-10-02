@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Lista de Clientes</title>
+    <meta charset="UTF-8"/>
+    
+</head>
+<body>
+<h2>Clientes Registrados</h2>
+
+<table border="1" class="table">
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Teléfono</th>
+        <th>Acciones</th>
+    </tr>
+    <tr th:each="cliente : ${clientes}">
+        <td th:text="${cliente.id}"></td>
+        <td th:text="${cliente.nombre}"></td>
+        <td th:text="${cliente.correo}"></td>
+        <td th:text="${cliente.telefono}"></td>
+        <td>
+            <a th:href="@{/clientes/editar/{id}(id=${cliente.id})}">Editar</a> |
+            <a th:href="@{/clientes/eliminar/{id}(id=${cliente.id})}">Eliminar</a>
+        </td>
+    </tr>
+</table>
+
+<br>
+<a th:href="@{/clientes/nuevo}">Agregar Cliente</a>
+</body>
+</html>
+
